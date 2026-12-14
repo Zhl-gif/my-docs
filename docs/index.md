@@ -1,17 +1,16 @@
-# Welcome to MkDocs
+# 我的开源技术文档
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+欢迎访问我的MkDocs静态网站。
 
-## Commands
+## 个人信息
+- 班级：2024级计算机科学与技术二班
+- 姓名：张环蕾
+- 学号：202401010117
+- 课程：开源软件开发
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+## 文档导航
+- [关于本项目](about.md)
+- [使用指南](guide.md)
+- [API参考](api.md)
 
-## Project layout
-
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+本页面用于验证GitHub Actions自动部署。
